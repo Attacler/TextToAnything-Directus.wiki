@@ -1,3 +1,4 @@
+### Installation
 To install the package, use either npm or yarn:
 
 ```sh

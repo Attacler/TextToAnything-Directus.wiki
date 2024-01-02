@@ -20,3 +20,24 @@ The toolbar has the following actions (from left to right):
 The editor on the left allows you to use HTML to style your PDF.
 
 It also allows you to use [LiquidJS](https://liquidjs.com/index.html) for any conditions/loops ect.
+
+### Using the template
+
+## Flows
+You can use the template in Flows with the TTA operation:
+
+<img src="https://github.com/Attacler/TextToAnything-Directus/assets/42644889/76d15312-8219-404a-9f70-d38cb4f192ee" height="500px">
+
+The fields are self describing and allow for the flow tags {{}} to be used for any variables.
+
+## Programmatically
+You can also generate PDF`s based on templates within Directus Hooks/Endpoints.
+This can be done trough globalThis.TTA.
+
+An example usage:
+```ts
+const fileID = await globalThis.TTA.generatePDFFromTemplate({
+  template: templateIDHere,
+  templatevariables: { variableOne: "A", variableTwo: "B"}
+});
+```

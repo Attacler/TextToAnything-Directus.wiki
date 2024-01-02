@@ -10,11 +10,14 @@ This can be done trough globalThis.TTA.
 An example usage:
 ```ts
 const fileID = await globalThis.TTA.generatePDFFromTemplate({
-    "html": "<h1>Hello {{name}}!</h1>",
-    "format": "A4",
-    "landscape": false,
-    "margin": 10,
-    "marginRight": 5,
-    "marginLeft": 500
+    "pdfoptions": {
+        "html": "<h1>Hello {{name}}!</h1>",
+        "format": "A4",
+       "landscape": false,
+       "margin": 10,
+       "marginRight": 5,
+       "marginLeft": 500,
+    },
+    "filename": "file.pdf"
 });
 ```

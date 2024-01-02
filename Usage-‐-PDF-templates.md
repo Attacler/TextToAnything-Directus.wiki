@@ -2,7 +2,7 @@ When opening the TTA module you will see the following:
 ![image](https://github.com/Attacler/TextToAnything-Directus/assets/42644889/b7dba772-d921-4a50-a4be-d39a6a46d3e4)
 Here you can see all templates and you can create new ones.
 
-### Creating a template
+## Creating a template
 On the top right you can click on the add button.
 
 <img src="https://github.com/Attacler/TextToAnything-Directus/assets/42644889/81ec4750-4b71-43e3-ada4-fb7824a6c177" height="300px">

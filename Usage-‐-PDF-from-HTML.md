@@ -9,7 +9,7 @@ This can be done trough globalThis.TTA.
 
 An example usage:
 ```ts
-const fileID = await globalThis.TTA.generatePDFFromTemplate({
+const fileID = await globalThis.TTA.generatePDF({
     "pdfoptions": {
         "html": "<h1>Hello {{name}}!</h1>",
         "format": "A4",

@@ -1,3 +1,4 @@
+# PDF templates
 When opening the TTA module you will see the following:
 ![image](https://github.com/Attacler/TextToAnything-Directus/assets/42644889/b7dba772-d921-4a50-a4be-d39a6a46d3e4)
 Here you can see all templates and you can create new ones.

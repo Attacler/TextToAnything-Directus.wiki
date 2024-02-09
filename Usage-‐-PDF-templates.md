@@ -11,9 +11,9 @@ On the top right you can click on the add button.
 Here you can fill in a form to create a new template.
 
 After this you can click on a template and it will open up the editor:
-![image](https://github.com/Attacler/TextToAnything-Directus/assets/42644889/52cfe33d-0cea-4bc3-91b9-62cce70e3ee8)
-The toolbar has the following actions (from left to right):
+![image](https://github.com/Attacler/TextToAnything-Directus/assets/42644889/104e3b37-99ae-443b-9a7f-a6fa6e7d0dab)The toolbar has the following actions (from left to right):
 * Edit template properties, edit the format/name ect here
+* Align your code (using [html-format](https://www.npmjs.com/package/html-format))
 * Save, save the template
 * Resizer, resizes the editor + preview window
 * Close, close the template editor

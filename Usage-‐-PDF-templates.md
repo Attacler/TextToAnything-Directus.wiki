@@ -11,16 +11,31 @@ On the top right you can click on the add button.
 Here you can fill in a form to create a new template.
 
 After this you can click on a template and it will open up the editor:
-![image](https://github.com/Attacler/TextToAnything-Directus/assets/42644889/104e3b37-99ae-443b-9a7f-a6fa6e7d0dab)The toolbar has the following actions (from left to right):
+![image](https://github.com/Attacler/TextToAnything-Directus/assets/42644889/89540480-56d9-4cf1-af7b-1ce333cd9b94)The toolbar has the following actions (from left to right):
 * Edit template properties, edit the format/name ect here
 * Align your code (using [html-format](https://www.npmjs.com/package/html-format))
 * Save, save the template
 * Resizer, resizes the editor + preview window
 * Close, close the template editor
 
-The editor on the left allows you to use HTML to style your PDF.
+The editor on the left allows you to use HTML to style your PDF. The dropdown allows you to switch between Header/Body/Footer. The header/footer will be repeated for every page.
 
 It also allows you to use [LiquidJS](https://liquidjs.com/index.html) for any conditions/loops ect.
+
+### Header/Footer
+The header and footer have support for the following tags:
+* **date** formatted print date
+* **title** document title
+* **pageNumber** current page number
+* **totalPages** total pages in the document
+And can be used with <span class="tagname"/>.
+
+Example:
+`<span class="pageNumber"/>/<span class="totalPages"/>`.
+
+Keep in mind that there is no support for rendering images from an url right now.
+
+You can embed images by using the Base64 format, you can use tools like [Base64 Guru](https://base64.guru/converter/encode/image) to convert your image into Base64.
 
 ## Using the template
 

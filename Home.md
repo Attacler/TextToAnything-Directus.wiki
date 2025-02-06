@@ -3,6 +3,13 @@ Welcome to the TextToAnything-Directus wiki!
 Here you will find any details about how TextToAnything works for Directus.
 
 Releases:
+1.3.0:
+ - Added the file download interface
+ - Added preview mode of the HTML
+ - Change icons of operations & interfaces
+
+1.2.0:
+ - Added support for footer & header inside of PDF generation
 
 1.1.1:
  - fix CORS issue while using the template editor

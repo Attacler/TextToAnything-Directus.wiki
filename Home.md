@@ -4,6 +4,9 @@ Here you will find any details about how TextToAnything works for Directus.
 
 Releases:
 
+1.3.1:
+ - Fixed UI bug
+
 1.3.0:
  - Added the file download interface
  - Added preview mode of the HTML

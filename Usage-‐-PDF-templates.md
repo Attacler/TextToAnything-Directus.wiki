@@ -6,15 +6,17 @@ Here you can see all templates and you can create new ones.
 ## Creating a template
 On the top right you can click on the add button.
 
+
 <img src="https://github.com/Attacler/TextToAnything-Directus/assets/42644889/81ec4750-4b71-43e3-ada4-fb7824a6c177" height="300px">
 
 Here you can fill in a form to create a new template.
 
 After this you can click on a template and it will open up the editor:
-![image](https://github.com/user-attachments/assets/a511bb53-d080-4dd2-b543-ddb60daaeb4c)
+![image](https://github.com/user-attachments/assets/f3de7258-e2cc-4557-8df9-b5369138bc64)
 The toolbar has the following actions (from left to right):
 * Edit template properties, edit the format/name ect here
-* Toggle code/preview mode, this will allow you to preview the HTML that is being generated or to just view the html as is.
+* Preview mode (dropdown), this will allow you to preview the HTML that is being generated, the PDF (preview mode), PDF (final output) or to just view the html as is.
+* Question mark, when hovering over you will have an explanation about the preview mode options
 * Align your code (using [html-format](https://www.npmjs.com/package/html-format))
 * Save, save the template
 * Resizer, resizes the editor + preview window

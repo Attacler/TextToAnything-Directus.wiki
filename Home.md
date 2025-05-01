@@ -4,7 +4,7 @@ Here you will find any details about how TextToAnything works for Directus.
 
 Releases:
 
-1.3.2:
+1.3.3:
  - Added preview mode for HTML/PDF preview/final PDF/Code
 
 1.3.1:

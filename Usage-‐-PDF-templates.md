@@ -15,7 +15,7 @@ After this you can click on a template and it will open up the editor:
 ![image](https://github.com/user-attachments/assets/f3de7258-e2cc-4557-8df9-b5369138bc64)
 The toolbar has the following actions (from left to right):
 * Edit template properties, edit the format/name ect here
-* Preview mode (dropdown), this will allow you to preview the HTML that is being generated, the PDF (preview mode), PDF (final output) or to just view the html as is.
+* Preview mode (dropdown), see below for explaination
 * Question mark, when hovering over you will have an explanation about the preview mode options
 * Align your code (using [html-format](https://www.npmjs.com/package/html-format))
 * Save, save the template
@@ -25,6 +25,15 @@ The toolbar has the following actions (from left to right):
 The editor on the left allows you to use HTML to style your PDF. The dropdown allows you to switch between Header/Body/Footer/Test input. The header/footer will be repeated for every page.
 
 It also allows you to use [LiquidJS](https://liquidjs.com/index.html) for any conditions/loops ect.
+
+#### Preview mode
+The preview mode has 4 modes:
+ - HTML - preview as webpage
+ - PDF (Preview) - watermarked, free
+ - PDF - final version, without watermark
+ - Code - preview without test input
+While the HTML and Code refresh the preview instantly, the PDF preview will require a button.
+The watermarked version is free to generate (check your plan on the limitations). While the final version might charge you depending on your plan.
 
 ### Test input
 The test input allows you to define a payload for the "preview" mode.

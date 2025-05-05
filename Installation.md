@@ -1,4 +1,10 @@
 ### Installation
+
+#### Marketplace
+To install TextToAnything trough the marketplace, simply search for "texttoanything".
+Do keep in mind that you need to have the environment variable "MARKETPLACE_TRUST=all".
+
+### NPM/Yarn
 To install the package, use either npm or yarn:
 
 ```sh

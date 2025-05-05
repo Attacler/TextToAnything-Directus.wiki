@@ -13,7 +13,7 @@ After selecting this the following fields will be shown:
 - Label, this is the button label of the download button
 - Flow, the flow will be triggered and is expected to give back a file id as text (see below for more explaination)
 
-## Flow
+## Example Flow
 
 The flow should be a webhook with the post method:
 

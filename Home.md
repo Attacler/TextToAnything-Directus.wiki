@@ -4,6 +4,9 @@ Here you will find any details about how TextToAnything works for Directus.
 
 Releases:
 
+1.4.0:
+ - Added support for OCR
+
 1.3.3:
  - Added preview mode for HTML/PDF preview/final PDF/Code
 

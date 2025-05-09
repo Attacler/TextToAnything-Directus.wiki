@@ -7,6 +7,7 @@ Releases:
 1.4.2:
  - Added support for scanning PDF`s with OCR
  - Restructure of the Github repository
+ - Bugfix for generating PDF`s from within a flow
 
 1.4.0/1.4.1:
  - Added support for OCR

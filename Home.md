@@ -4,7 +4,11 @@ Here you will find any details about how TextToAnything works for Directus.
 
 Releases:
 
-1.4.0:
+1.4.2:
+ - Added support for scanning PDF`s with OCR
+ - Restructure of the Github repository
+
+1.4.0/1.4.1:
  - Added support for OCR
 
 1.3.3:
